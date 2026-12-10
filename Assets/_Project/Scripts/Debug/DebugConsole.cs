@@ -31,6 +31,9 @@ namespace RegressionProtocol.DebugTools
 
         public static DebugConsole Instance { get; private set; }
 
+        /// <summary>True while the console is open. Gameplay input is ignored while open.</summary>
+        public bool IsOpen => open;
+
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
         private static void ResetOnPlay()
         {

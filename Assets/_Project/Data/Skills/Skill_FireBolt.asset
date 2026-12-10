@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85cff25b5c0204e4494b3f3ad7e06a31, type: 3}
+  m_Name: Skill_FireBolt
+  m_EditorClassIdentifier: Assembly-CSharp::RegressionProtocol.Skills.SkillData
+  id: fire_bolt
+  displayName: Fire Bolt
+  description: A homing bolt of fire.
+  element: 1
+  form: 1
+  modifiers: 
+  rank: 1
+  isPlayerOnly: 0
+  manaCost: 15
+  cooldown: 1.5
+  castTime: 0.15
+  damage: 20
+  staggerDamage: 10
+  radius: 0.3
+  range: 22
+  slowMultiplier: 1
+  slowDuration: 0
+  color: {r: 1, g: 0.45, b: 0.1, a: 1}

@@ -72,5 +72,38 @@ DebugCommands.Register("heal", "heal : restore player HP", args =>
 });
 ```
 
-## Next: Milestone 2
-Player combat: movement, third-person camera, lock-on, light and heavy attacks, dodge, parry, 3 skills, 1 enemy type.
+## Milestone 2: Player combat
+
+### Setup
+1. Packages installed: Cinemachine (`com.unity.cinemachine`), AI Navigation (`com.unity.ai.navigation`)
+2. Extract the Milestone 2 zip into the project root, overwrite when asked
+3. Menu: **Regression Protocol > Setup > 3. Build Combat Test Scene**
+4. Press Play
+
+### Controls
+
+| Action | Keyboard / Mouse | Gamepad |
+| --- | --- | --- |
+| Move | WASD | Left stick |
+| Look | Mouse | Right stick |
+| Sprint | Left Shift | Left stick press |
+| Light attack (3-hit combo) | Left click | X / Square |
+| Heavy attack (hold to charge) | Right click | Y / Triangle |
+| Dodge (i-frames) | Space | A / Cross |
+| Block (hold) / Parry (tap just before a hit) | Q | LB / L1 |
+| Lock on | Middle click or Tab | Right stick press |
+| Switch target | Scroll wheel | D-pad left/right |
+| Skills 1 / 2 / 3 | 1 / 2 / 3 | RB / RT / LT |
+| Debug console | ` or F1 | |
+
+### What to try
+- Enemies turn red while winding up. Dodge right before the hit for a **Perfect Dodge** (slow motion, +10 mana).
+- Tap Q right before a hit to **Parry**. It fills the attacker's stagger bar.
+- Fill an enemy's yellow stagger bar to **Stagger** it (turns purple, takes 50% more damage).
+- Frost Nova slows everything it hits. Phantom Step dashes through enemies untouchable.
+
+### Debug commands
+`spawn 5`, `killall`, `god`, `heal`, `revive`, `skills`, `cooldowns`, `timescale 0.3`
+
+## Next: Milestone 3
+First full gate: 3 rooms and a boss, loot drop, gate clear and fail flow.

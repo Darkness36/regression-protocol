@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85cff25b5c0204e4494b3f3ad7e06a31, type: 3}
+  m_Name: Skill_PhantomStep
+  m_EditorClassIdentifier: Assembly-CSharp::RegressionProtocol.Skills.SkillData
+  id: phantom_step
+  displayName: Phantom Step
+  description: Dash through enemies, untouchable, cutting everything in the path.
+  element: 4
+  form: 6
+  modifiers: 
+  rank: 2
+  isPlayerOnly: 0
+  manaCost: 20
+  cooldown: 4
+  castTime: 0.05
+  damage: 12
+  staggerDamage: 12
+  radius: 1.2
+  range: 7
+  slowMultiplier: 1
+  slowDuration: 0
+  color: {r: 0.55, g: 0.3, b: 0.9, a: 1}
